@@ -67,32 +67,9 @@ I'm interested in building secure software, understanding system vulnerabilities
   <img src="https://img.shields.io/badge/Post--Quantum_Cryptography-0A66C2?style=flat-square" />
 </p>
 
-## Featured Projects
 
-### Post-Quantum Cryptography Migration & Verification Platform
-**Graduation Project — In Progress**
 
-A platform under development focused on cryptographic security assessment and supporting the transition toward Post-Quantum Cryptography.
-
-Areas of work include:
-- PQC verification and migration assessment.
-- TLS security analysis.
-- Cryptographic vulnerability assessment.
-- Security evidence collection and reporting.
-
-### Cryptography Software Project
-An academic software project implementing cryptographic concepts, encryption and decryption, key management, and message authentication.
-
-### Online Shoppers Purchasing Intention — Data Mining
-A machine learning project analyzing online shopping sessions and predicting purchasing intention using classification and clustering techniques.
-
-### AWS Cloud Computing Project
-A hands-on cloud project involving AWS infrastructure, networking, compute resources, and deployment.
-
-### Backend Development Projects
-Backend application development using Laravel, PHP, Java, and relational databases.
-
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 🔐 Post-Quantum Cryptography Migration & Verification Platform
 **Graduation Project | In Progress**
