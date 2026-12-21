@@ -39,6 +39,81 @@ I'm interested in building secure software, understanding system vulnerabilities
 
 **Tools:** Git, GitHub, VS Code
 
+<h2 align="center">⚡ Technology Stack & Technical Expertise</h2>
+
+<p align="center">
+  <i>Technologies and tools I work with and continuously explore</i>
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,php&theme=dark" />
+
+</td>
+<td align="center" width="50%">
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=laravel,php&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+
+</td>
+<td align="center" width="50%">
+
+### ☁️ Cloud & AWS
+
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
+<img src="https://img.shields.io/badge/VPC-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🐳 DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux&theme=dark" />
+
+</td>
+<td align="center" width="50%">
+
+### 🔐 Cybersecurity
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git&theme=dark" />
+
+<br/>
+
+Cryptography • Network Security • Vulnerability Assessment
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">🛠️ Development Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
+
 ## Featured Projects
 
 ### Post-Quantum Cryptography Migration & Verification Platform
