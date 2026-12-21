@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Elhagry Profile Banner">
+  <img src="./assets/ahmed-elhagry-banner.png" width="100%" alt="Ahmed Elhagry Profile Banner">
 </p>
 # Ahmed Elhagry
 
