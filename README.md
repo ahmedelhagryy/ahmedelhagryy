@@ -39,79 +39,32 @@ I'm interested in building secure software, understanding system vulnerabilities
 
 **Tools:** Git, GitHub, VS Code
 
-<h2 align="center">⚡ Technology Stack & Technical Expertise</h2>
+
+<h2 align="center">⚡ Technology Stack</h2>
 
 <p align="center">
-  <i>Technologies and tools I work with and continuously explore</i>
+  <i>Technologies & Tools I Work With</i>
 </p>
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,php,laravel,mysql,postgres,aws,docker,kubernetes,linux,bash,git,github,vscode&theme=dark&perline=7" />
+</p>
 
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,php&theme=dark" />
-
-</td>
-<td align="center" width="50%">
-
-### ⚙️ Backend Development
-
-<img src="https://skillicons.dev/icons?i=laravel,php&theme=dark" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
-
-</td>
-<td align="center" width="50%">
-
-### ☁️ Cloud & AWS
-
-<img src="https://skillicons.dev/icons?i=aws&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
-<img src="https://img.shields.io/badge/VPC-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🐳 DevOps & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux&theme=dark" />
-
-</td>
-<td align="center" width="50%">
-
-### 🔐 Cybersecurity
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git&theme=dark" />
-
-<br/>
-
-Cryptography • Network Security • Vulnerability Assessment
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">🛠️ Development Tools</h3>
+<h3 align="center">☁️ AWS Cloud Services</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+  <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+<h3 align="center">🔐 Cybersecurity</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cryptography-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Network_Security-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vulnerability_Assessment-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Post--Quantum_Cryptography-0A66C2?style=flat-square" />
 </p>
 
 ## Featured Projects
