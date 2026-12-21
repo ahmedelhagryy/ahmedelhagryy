@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Ahmed Elhagry Profile Banner">
+</p>
 # Ahmed Elhagry
 
 ### Computer Engineer | Cybersecurity | Software Engineering
