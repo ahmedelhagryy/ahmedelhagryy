@@ -92,6 +92,76 @@ A hands-on cloud project involving AWS infrastructure, networking, compute resou
 ### Backend Development Projects
 Backend application development using Laravel, PHP, Java, and relational databases.
 
+## 🚀 Featured Projects
+
+### 🔐 Post-Quantum Cryptography Migration & Verification Platform
+**Graduation Project | In Progress**
+
+A security platform under development designed to assess cryptographic security and support the migration toward Post-Quantum Cryptography (PQC).
+
+- Post-Quantum Cryptography verification and migration assessment.
+- TLS security analysis and cryptographic configuration evaluation.
+- Cryptographic vulnerability assessment.
+- Security evidence collection and automated reporting.
+
+**Focus:** PQC · TLS Security · Cryptographic Verification · Security Assessment
+
+---
+
+### 🔒 Cryptography Software Project
+**Academic Project**
+
+A software application implementing core cryptographic concepts and secure data handling mechanisms.
+
+- Encryption and decryption implementation.
+- Cryptographic key generation and management.
+- Message authentication and data integrity.
+- Practical application of cryptographic algorithms.
+
+**Focus:** Cryptography · Encryption · Key Management · Data Integrity
+
+---
+
+### 📊 Online Shoppers Purchasing Intention
+**Data Mining & Machine Learning Project**
+
+A machine learning project analyzing online shopping behavior to predict customers' purchasing intentions using classification and clustering techniques.
+
+- Data preprocessing and exploratory data analysis.
+- Feature selection and model optimization.
+- Random Forest classification and customer segmentation using K-Means.
+- Model evaluation and interactive results visualization.
+
+**Focus:** Python · Machine Learning · Random Forest · K-Means · Data Analysis
+
+---
+
+### ☁️ AWS Cloud Computing Project
+**Cloud Infrastructure & Deployment**
+
+A hands-on cloud infrastructure project built using Amazon Web Services (AWS), focusing on networking, compute resources, storage, and deployment.
+
+- VPC architecture with public and private subnets.
+- EC2 instance provisioning and configuration.
+- Amazon S3 storage integration.
+- Cloud networking and infrastructure management.
+
+**Focus:** AWS · EC2 · S3 · VPC · Cloud Networking
+
+---
+
+### ⚙️ Backend Development Projects
+**Application Development**
+
+Backend application development focused on building structured, database-driven applications and RESTful services.
+
+- Backend development using Laravel and PHP.
+- Object-Oriented Programming with Java.
+- REST API development and integration.
+- Relational database design and management.
+
+**Focus:** Laravel · PHP · Java · REST APIs · MySQL · PostgreSQL
+
 ## Currently Learning
 
 - eJPT preparation — INE.
